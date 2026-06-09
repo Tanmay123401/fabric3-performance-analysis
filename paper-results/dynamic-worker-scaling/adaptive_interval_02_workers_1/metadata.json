@@ -1,0 +1,7 @@
+{
+  "interval_index": 2,
+  "worker_count": 1,
+  "target_tps": 250,
+  "payload_kb": 1,
+  "control_interval_seconds": 10
+}

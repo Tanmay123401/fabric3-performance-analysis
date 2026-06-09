@@ -1,0 +1,24 @@
+name: Dynamic-Worker-Scaling
+
+monitors:
+  transaction:
+    - module: logging
+      options:
+        loggerModuleName: txinfo
+        messageLevel: info
+
+test:
+  workers:
+    number: 10
+  rounds:
+    - label: createAsset_workers_10
+      description: Dynamic worker scaling at 10 workers
+      txNumber: 1000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 200
+      workload:
+        module: workloads/createAsset.js
+        arguments:
+          payloadKB: 1

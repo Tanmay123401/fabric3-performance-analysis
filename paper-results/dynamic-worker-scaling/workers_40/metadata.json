@@ -1,0 +1,7 @@
+{
+  "worker_count": 40,
+  "target_tps": 200,
+  "tx_number": 1000,
+  "payload_kb": 1,
+  "network_config": "network.yaml"
+}

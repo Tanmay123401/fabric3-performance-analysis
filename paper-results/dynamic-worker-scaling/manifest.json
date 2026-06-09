@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-06-03T12:26:11.581181",
+  "target_tps": 200,
+  "tx_number": 1000,
+  "payload_kb": 1,
+  "runs": [
+    {
+      "worker_count": 1,
+      "run_dir": "/Users/tanmay/fabric-3-research/paper-results/dynamic-worker-scaling/workers_1"
+    },
+    {
+      "worker_count": 5,
+      "run_dir": "/Users/tanmay/fabric-3-research/paper-results/dynamic-worker-scaling/workers_5"
+    },
+    {
+      "worker_count": 10,
+      "run_dir": "/Users/tanmay/fabric-3-research/paper-results/dynamic-worker-scaling/workers_10"
+    },
+    {
+      "worker_count": 20,
+      "run_dir": "/Users/tanmay/fabric-3-research/paper-results/dynamic-worker-scaling/workers_20"
+    },
+    {
+      "worker_count": 40,
+      "run_dir": "/Users/tanmay/fabric-3-research/paper-results/dynamic-worker-scaling/workers_40"
+    }
+  ]
+}

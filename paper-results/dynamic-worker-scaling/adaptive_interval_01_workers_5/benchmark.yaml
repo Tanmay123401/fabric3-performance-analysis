@@ -1,0 +1,24 @@
+name: Adaptive-Dynamic-Worker-Scaling
+
+monitors:
+  transaction:
+    - module: logging
+      options:
+        loggerModuleName: txinfo
+        messageLevel: info
+
+test:
+  workers:
+    number: 5
+  rounds:
+    - label: adaptive_interval_1_workers_5
+      description: Adaptive worker scaling interval 1 with 5 workers
+      txDuration: 10
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 250
+      workload:
+        module: workloads/createAsset.js
+        arguments:
+          payloadKB: 1
